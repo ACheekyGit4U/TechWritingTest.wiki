@@ -6,8 +6,6 @@ Welcome to the TechWritingTest wiki!
 | col22 | col33| col99 |
 --- | --- | ---
 
-<table><tr>fuck</tr><hr>
-<tr>smegma</tr></table>
 
 
 https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/wiki/This-is-My-First-Page-Here
